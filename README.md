@@ -33,4 +33,16 @@ See `MSCL_SS/README.md` and the experiment-specific documentation for further de
 
 ## Third-party code
 
-The included baseline library comes from [Industrial-Time-Series-Soft-Sensor](https://github.com/YuAn-06/Industrial-Time-Series-Soft-Sensor). Its license is retained in `Industrial-Time-Series-Soft-Sensor/LICENSE.txt`. No additional license for the original MSCL-SS code is assigned by this upload.
+The included baseline library comes from [Industrial-Time-Series-Soft-Sensor](https://github.com/YuAn-06/Industrial-Time-Series-Soft-Sensor). Its license is retained in `Industrial-Time-Series-Soft-Sensor/LICENSE.txt`.
+
+## Publication and Citation
+
+The manuscript associated with MSCL-SS has not yet been published. The publication details, DOI, and recommended citation will be added here after publication. No final bibliographic citation is currently available.
+
+## Copyright Notice
+
+Copyright © 2026 Yiqi Liu. All rights reserved.
+
+Unless otherwise stated, the original MSCL-SS source code and accompanying documentation in this repository are copyrighted by Yiqi Liu. Public availability of this repository does not grant permission to reproduce, modify, redistribute, or commercially use these materials beyond rights provided by applicable law. For permission requests, please contact the repository owner.
+
+Third-party code remains the property of its respective copyright holders and is governed by its accompanying licenses. In particular, the included Industrial-Time-Series-Soft-Sensor library is subject to the license provided in its directory. This notice does not alter or restrict rights granted under those third-party licenses.
